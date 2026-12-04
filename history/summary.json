@@ -24,21 +24,21 @@
     "url": "https://mail.wedare.net/.well-known/jmap",
     "icon": "https://icons.duckduckgo.com/ip3/mail.wedare.net.ico",
     "slug": "jmap-api-mail-server",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.51%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "99.97%",
-    "time": 910,
-    "timeDay": 630,
-    "timeWeek": 847,
-    "timeMonth": 907,
-    "timeYear": 910,
+    "time": 907,
+    "timeDay": 608,
+    "timeWeek": 816,
+    "timeMonth": 896,
+    "timeYear": 907,
     "dailyMinutesDown": {
       "2026-07-23": 62,
       "2026-11-19": 5,
-      "2026-12-04": 5
+      "2026-12-04": 7
     }
   },
   {
@@ -46,14 +46,14 @@
     "url": "mail.wedare.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-inbound-port-25",
-    "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "92.43%",
-    "uptimeWeek": "87.80%",
+    "status": "up",
+    "uptime": "99.43%",
+    "uptimeDay": "92.27%",
+    "uptimeWeek": "87.78%",
     "uptimeMonth": "97.19%",
-    "uptimeYear": "99.44%",
+    "uptimeYear": "99.43%",
     "time": 114,
-    "timeDay": 108,
+    "timeDay": 107,
     "timeWeek": 116,
     "timeMonth": 115,
     "timeYear": 114,
@@ -65,7 +65,7 @@
       "2026-12-01": 192,
       "2026-12-02": 393,
       "2026-12-03": 179,
-      "2026-12-04": 79
+      "2026-12-04": 81
     }
   },
   {
@@ -73,20 +73,20 @@
     "url": "mail.wedare.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-submission-port-465",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.97%",
     "time": 114,
-    "timeDay": 131,
-    "timeWeek": 121,
-    "timeMonth": 120,
+    "timeDay": 110,
+    "timeWeek": 117,
+    "timeMonth": 119,
     "timeYear": 114,
     "dailyMinutesDown": {
       "2026-07-23": 61,
-      "2026-12-04": 0
+      "2026-12-04": 3
     }
   },
   {
