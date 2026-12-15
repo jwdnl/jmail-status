@@ -46,11 +46,11 @@
     "url": "mail.wedare.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-inbound-port-25",
-    "status": "up",
+    "status": "down",
     "uptime": "99.62%",
-    "uptimeDay": "86.41%",
-    "uptimeWeek": "91.17%",
-    "uptimeMonth": "97.97%",
+    "uptimeDay": "86.40%",
+    "uptimeWeek": "91.24%",
+    "uptimeMonth": "97.98%",
     "uptimeYear": "99.62%",
     "time": 114,
     "timeDay": 111,
@@ -58,12 +58,13 @@
     "timeMonth": 114,
     "timeYear": 114,
     "dailyMinutesDown": {
-      "2026-12-09": 38,
+      "2026-12-09": 31,
       "2026-12-10": 130,
       "2026-12-11": 156,
       "2026-12-12": 139,
       "2026-12-13": 229,
-      "2026-12-14": 196
+      "2026-12-14": 196,
+      "2026-12-15": 0
     }
   },
   {
