@@ -47,11 +47,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-inbound-port-25",
     "status": "down",
-    "uptime": "99.62%",
-    "uptimeDay": "86.40%",
-    "uptimeWeek": "91.24%",
-    "uptimeMonth": "97.98%",
-    "uptimeYear": "99.62%",
+    "uptime": "99.61%",
+    "uptimeDay": "85.11%",
+    "uptimeWeek": "91.06%",
+    "uptimeMonth": "97.94%",
+    "uptimeYear": "99.61%",
     "time": 114,
     "timeDay": 111,
     "timeWeek": 113,
@@ -64,7 +64,7 @@
       "2026-12-12": 139,
       "2026-12-13": 229,
       "2026-12-14": 196,
-      "2026-12-15": 0
+      "2026-12-15": 19
     }
   },
   {
