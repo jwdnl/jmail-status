@@ -46,7 +46,7 @@
     "url": "mail.wedare.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-inbound-port-25",
-    "status": "up",
+    "status": "down",
     "uptime": "99.74%",
     "uptimeDay": "90.74%",
     "uptimeWeek": "93.75%",
