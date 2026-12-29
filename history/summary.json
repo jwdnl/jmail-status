@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 664,
-    "timeDay": 829,
+    "timeDay": 769,
     "timeWeek": 734,
     "timeMonth": 746,
     "timeYear": 664,
@@ -31,8 +31,8 @@
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.97%",
     "time": 906,
-    "timeDay": 906,
-    "timeWeek": 851,
+    "timeDay": 876,
+    "timeWeek": 849,
     "timeMonth": 874,
     "timeYear": 906,
     "dailyMinutesDown": {
@@ -46,11 +46,11 @@
     "url": "mail.wedare.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp-inbound-port-25",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "85.77%",
-    "uptimeWeek": "92.97%",
-    "uptimeMonth": "98.38%",
+    "uptimeDay": "85.24%",
+    "uptimeWeek": "92.89%",
+    "uptimeMonth": "98.36%",
     "uptimeYear": "99.72%",
     "time": 113,
     "timeDay": 112,
@@ -62,7 +62,7 @@
       "2026-12-26": 144,
       "2026-12-27": 109,
       "2026-12-28": 151,
-      "2026-12-29": 201
+      "2026-12-29": 209
     }
   },
   {
@@ -77,9 +77,9 @@
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.98%",
     "time": 114,
-    "timeDay": 121,
-    "timeWeek": 109,
-    "timeMonth": 113,
+    "timeDay": 116,
+    "timeWeek": 110,
+    "timeMonth": 114,
     "timeYear": 114,
     "dailyMinutesDown": {
       "2026-07-23": 61,
@@ -97,11 +97,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 556,
-    "timeDay": 487,
-    "timeWeek": 506,
+    "time": 555,
+    "timeDay": 538,
+    "timeWeek": 511,
     "timeMonth": 535,
-    "timeYear": 556,
+    "timeYear": 555,
     "dailyMinutesDown": {}
   }
 ]
